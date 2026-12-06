@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Multimedia y Formularios | A&amp;B Digital</title>
+  </head>
+  <body bgcolor="#E8F5FF">
+    <header>
+      <h1>
+        <img
+          src="../imagenes/logo.png"
+          alt="Logotipo de la empresa"
+          width="70"
+          height="50"
+          align="left"/>
+        <font size="+4"><b><font color="#4493AB">A&amp;B Digital</font></b></font>
+      </h1>
+
+      <h2>Multimedia y Formularios de Contacto</h2>
+
+      <hr align="center" size="2" width="100%" />
+
+        <nav>
+            <ul>
+                <li><a href="../index.html"><font color="#F72A02">&larr; Volver a la página principal</font></a></li>
+                <li><a href="#video">Vídeo</a></li>
+                <li><a href="#audio">Audio</a></li>
+                <li><a href="#form-contacto">Formulario de Contacto</a></li>
+                <li><a href="#form-presupuesto">Solicitud de Presupuesto</a></li>
+            </ul>
+        </nav>       
+    </header>
+
+    <hr align="center" size="2" width="100%" />
+
+    <main>
+      <section id="video">
+        <h2>Vídeo de presentación</h2>
+        <p>
+          A continuación puedes ver un vídeo explicativo de quienes somos y nuestros servicios.
+        </p>
+
+        <video width="480" height="270" controls poster="../imagenes/logo.png">
+          <source src="../multimedia/video-ab-digital.mp4" type="video/mp4">
+          <source src="../multimedia/video-ab-digital.webm" type="video/webm">
+          <p>
+            Tu navegador no soporta vídeo HTML5.
+            <a href="../multimedia/video-ab-digital.mp4">Descarga el vídeo</a>
+          </p>
+        </video>
+      </section>
+
+      <hr align="center" size="1" width="90%" />
+
+      <section id="audio">
+        <h2>Audio informativo</h2>
+        <p>
+          Escucha este breve audio explicativo sobre nuestros horarios de
+          atención al cliente.
+        </p>
+
+        <audio controls>
+          <source src="../multimedia/audio-horario.mp3" type="audio/mpeg">
+          <source src="../multimedia/audio-horario.wav" type="audio/wav">
+          <p>Tu navegador no soporta audio HTML5.</p>
+        </audio>
+      </section>
+
+      <hr align="center" size="1" width="90%" />
+
+      <section id="form-contacto">
+        <h2>Formulario de Contacto</h2>
+        <form action="mailto:arandamiranda.amador@loscerros.org" method="post">
+          <fieldset>
+            <legend>Rellena tus datos y nos pondremos en contacto contigo</legend>
+              <label for="nombre">Nombre completo:</label><br>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                minlength="3"
+                maxlength="40"
+                required>
+                <br><br>
+
+              <label for="email">Correo electrónico:</label><br>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="ejemplo@correo.com"
+                required>
+                <br><br>
+
+              <label for="telefono">Teléfono:</label><br>
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                pattern="[6-9][0-9]{8}"
+                title="Introduce 9 dígitos, empezando por 6, 7, 8 o 9"
+                placeholder="612345678">
+              <br><br>
+
+              <label for="mensaje">Tu mensaje:</label><br>
+              <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea>
+              <br><br>
+
+              <input type="checkbox" id="privacidad" name="privacidad" required>
+              <label for="privacidad">He leído y acepto la política de privacidad</label>
+              <br><br>
+
+              <input type="submit" value="Enviar mensaje">
+              <input type="reset" value="Borrar formulario">
+          </fieldset>
+        </form>
+      </section>
+
+      <hr align="center" size="1" width="90%" />
+
+      <section id="form-presupuesto">
+        <h2>Solicitud de Presupuesto</h2>
+        <form action="mailto:arandamiranda.amador@loscerros.org" method="post">
+          <fieldset>
+            <legend>Cuéntanos qué necesitas y te enviaremos un presupuesto sin compromiso</legend>
+              <label for="nombre2">Nombre de la empresa o particular:</label><br>
+              <input type="text" id="nombre2" name="nombre2" required><br><br>
+
+              <label for="servicio">Tipo de servicio solicitado:</label><br>
+              <select id="servicio" name="servicio" required>
+                <option value="">-- Selecciona una opción --</option>
+                <option value="soporte">Soporte técnico</option>
+                <option value="redes">Instalación de redes</option>
+                <option value="web">Desarrollo de página web</option>
+                <option value="otro">Otro</option>
+              </select><br><br>
+
+              <p>Urgencia del servicio:</p>
+              <input type="radio" id="urgente" name="urgencia" value="urgente">
+              <label for="urgente">Urgente (en menos de 48h)</label><br>
+              <input type="radio" id="normal" name="urgencia" value="normal" checked>
+              <label for="normal">Normal (en la próxima semana)</label><br>
+              <input type="radio" id="flexible" name="urgencia" value="flexible">
+              <label for="flexible">Flexible</label><br><br>
+
+              <label for="fecha">Fecha deseada de inicio:</label><br>
+              <input type="date" id="fecha" name="fecha"><br><br>
+
+              <input type="submit" value="Solicitar presupuesto">
+              <input type="reset" value="Borrar formulario">
+          
+          </fieldset>
+        </form>
+      </section>
+
+    </main>
+
+    <hr align="center" size="2" width="100%" />
+
+    <footer>
+      <p>
+        <a href="../index.html">Volver al inicio</a>
+      </p>
+      <p>
+        <small>&copy; 2026 A&amp;B Digital - Todos los derechos reservados.</small>
+      </p>
+    </footer>
+
+  </body>
+</html>
