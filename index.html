@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lenguaje HTML y creacion sitio WEB</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>A&amp;B Digital</title>
   </head>
-  <body bgcolor="#E8F5FF">
+  <body bgcolor="#E8F5FF" id="inicio">
     <header>
       <h1>
         <img
@@ -13,19 +13,15 @@
           alt="Logotipo de la empresa"
           width="70"
           height="50"
-          align="left"
-        />
-        <font size="+4"
-          ><b><font color="#4493AB">A&B Digital</font></b></font
-        >
+          align="left"/>
+        <font size="+4"><b><font color="#4493AB">A&amp;B Digital</font></b></font>
       </h1>
 
       <h2>Informatica, software, soporte tecnico y consultoria.</h2>
       <p>
-        <font color="0975EB"
-          ><i><u>Técnico en Sistemas Microinformáticos y Redes</u></i></font
-        >
+        <font color="#0975EB"><i><u>Técnico en Sistemas Microinformáticos y Redes</u></i></font>
       </p>
+
       <hr align="center" size="2" width="100%" />
 
       <nav>
@@ -33,8 +29,9 @@
           <li><a href="#sobre-Nosotros">Sobre Nosotros</a></li>
           <li><a href="#habilidades">Habilidades</a></li>
           <li><a href="#proyectos">Proyectos</a></li>
-          <li><a href="#horario">Horario / Disponibilidad</a></li>
+          <li><a href="#horario">Horario y Disponibilidad</a></li>          
           <li><a href="#contacto">Contacto</a></li>
+          <li><a href="paginas/multimedia-formularios.html">Multimedia y Formularios</a></li>
         </ul>
       </nav>
     </header>
@@ -50,11 +47,10 @@
           width="150"
           height="100"
           align="left"
-          hspace="15"
-        />
+          hspace="15"/>
 
         <p>
-          ¡Hola! Somos <b>A&B Digital</b>. Una empresa nacida en Martos en el
+          ¡Hola! Somos <b>A&amp;B Digital</b>. Una empresa nacida en Martos en el
           año 2026, donde vamos creciendo de forma progresiva para cubrir todos
           los sectores relacionados con la informática y el tratamiento de
           datos.<br />
@@ -71,20 +67,16 @@
         </p>
       </section>
 
-      <hr align="center" size="1" width="90%" />
+      <hr align="center" size="1" width="80%" />
 
       <section id="habilidades">
         <h2>Habilidades Técnicas</h2>
-        <p>
-          A continuación se detallan las competencias y conocimientos
-          adquiridos:
-        </p>
+        <p>A continuación se detallan las competencias y conocimientos adquiridos:</p>
 
         <ul type="disk">
           <li>Sistemas Operativos (Windows Server, Linux/Ubuntu)</li>
           <li>Redes y Servicios (DHCP, DNS, Virtualización)</li>
-          <li>
-            Lenguajes de Marcado y Desarrollo:
+          <li>Lenguajes de Marcado y Desarrollo:
             <ul type="circle">
               <li>HTML5 &amp; CSS3</li>
               <li>Configuración de Servidores Web</li>
@@ -94,7 +86,7 @@
         </ul>
       </section>
 
-      <hr align="center" size="1" width="90%" />
+      <hr align="center" size="1" width="80%" />
 
       <section id="proyectos">
         <h2>Tipos de Proyectos</h2>
@@ -103,38 +95,33 @@
           <h3>Proyecto 1: Despliegue de Red Local Virtualizada</h3>
           <p>
             Configuración e interconexión de máquinas virtuales cliente-servidor
-            mediante <i>VirtualBox</i>,<i>VMware</i> y <i>Hyper-V</i>.
+            mediante<i>VirtualBox, VMware y Hyper-V</i>.
           </p>
-          <a href="https://acortar.link/zg5mNf" target="_blank"
-            >Conectar 2 MAQUINAS VIRTUALES en RED.</a
-          >
+          <a href="https://acortar.link/zg5mNf" target="_blank">Conectar 2 MAQUINAS VIRTUALES en RED.</a>
         </article>
 
         <article>
           <h3>Proyecto 2: Servidor DNS Local</h3>
           <p>
-            Instalación y validación de resolución de nombres en entorno seguro
-            utilizando <code>dnsmasq</code> sobre Ubuntu Server.
+            Instalación y validación de resolución de nombres en entorno seguro utilizando 
+            <code>dnsmasq</code> sobre Ubuntu Server.
           </p>
-          <a href="https://acortar.link/Fl80Lb" target="_blank"
-            >Servidor DNS Ubuntu.</a
-          >
+          <a href="https://acortar.link/Fl80Lb" target="_blank">Servidor DNS Ubuntu.</a>
         </article>
         <p>
           Puedes descargar nuestro currículum actualizado en PDF:
-          <a href="documentos/CV A&B Digital.pdf" target="_blank"
-            >Pulsa aquí para descargar CV</a
-          >
+          <a href="documentos/cv-ab-digital.pdf" target="_blank"
+            >Pulsa aquí para descargar CV</a>
         </p>
       </section>
 
-      <hr align="center" size="1" width="90%" />
+      <hr align="center" size="1" width="80%" />
 
       <section id="horario">
         <h2>Horario y Planificación Semanal</h2>
         <p>Estructura de dedicación a trabajos y tareas de laboratorio:</p>
 
-        <table border="2" cellspacing="0" cellpadding="6" width="60%">
+        <table border="2" cellspacing="0" cellpadding="6" width="70%">
           <thead>
             <tr bgcolor="#4EAECC">
               <th>Hora / Día</th>
@@ -152,15 +139,14 @@
               <td align="center">Sistemas Operativos</td>
               <td align="center">HTML5 / Web</td>
               <td align="center">Redes Locales</td>
-              <td align="center">Laboratorio Práctico</td>
+              <td rowspan="2" align="center">Laboratorio Práctico</td>
             </tr>
             <tr>
               <td align="center"><b>10:00 - 12:00</b></td>
               <td align="center">Redes Locales</td>
               <td align="center">HTML5 / Web</td>
               <td align="center">Servicios DNS/DHCP</td>
-              <td align="center">Sistemas Operativos</td>
-              <td align="center">Documentación Tareas</td>
+              <td align="center">Sistemas Operativos</td>              
             </tr>
             <tr>
               <td align="center"><b>12:00 - 14:00</b></td>
@@ -172,7 +158,7 @@
         </table>
       </section>
 
-      <hr align="center" size="1" width="90%" />
+      <hr align="center" size="1" width="80%" />
 
       <aside id="info-adicional">
         <h3>Información Adicional</h3>
@@ -181,14 +167,14 @@
           <li>
             <a
               href="https://developer.mozilla.org/es/docs/Web/HTML"
-              target="_blank"
-              >Documentación Oficial HTML5 (MDN)</a
-            >
+              target="_blank">Documentación Oficial HTML5 (MDN)
+            </a>
           </li>
           <li>
-            <a href="https://www.w3schools.com/html/" target="_blank"
-              >Tutoriales W3Schools HTML</a
-            >
+            <a 
+              href="https://www.w3schools.com/html/" 
+              target="_blank">Tutoriales W3Schools HTML
+            </a>
           </li>
         </ol>
       </aside>
@@ -199,25 +185,27 @@
     <footer id="contacto">
       <h2>Contacto</h2>
       <p>
-        Si deseas ponerte en contacto conmigo para consultas o propuestas
-        laborales:
+        Si deseas ponerte en contacto conmigo para consultas o 
+        propuestas laborales:
       </p>
       <ul>
         <li>
           <strong>Email:</strong>
-          <a href="mailto:arandamiranda.amador@loscerros.org"
-            >arandamiranda.amador@loscerros.org</a
-          >
+          <a href="mailto:arandamiranda.amador@loscerros.org">
+            arandamiranda.amador@loscerros.org
+          </a>
         </li>
         <li>
           <strong>Perfil Profesional:</strong>
-          <a href="https://www.linkedin.com" target="_blank"
-            >Mi Perfil en LinkedIn</a
-          >
+          <a href="https://www.linkedin.com" target="_blank">
+            Mi Perfil en LinkedIn
+          </a>
         </li>
       </ul>
-      <p>
-        <small>&copy; 2026 - Todos los derechos reservados. </small>
+      <p>       
+        <a href="#inicio">Volver arriba</a>
+        <br><br>
+        <small>&copy; 2026 A&amp;B Digital - Todos los derechos reservados.</small>
       </p>
     </footer>
   </body>
